@@ -127,11 +127,14 @@ feat: jalankan PHP dan siapkan penerima
 feat: tampilkan tiga isian POST dengan encoding
 feat: validasi dan uji buku tamu
 docs: lembar kerja, hasil uji, dan audit
+docs: catat hasil uji ulang di XAMPP 8.3.37
+docs: rapikan tabel hasil uji XAMPP
+docs: isi tautan repository
 ```
 
 ## Luaran akhir
 
-- Tautan repository: ............ (lihat `dokumentasi/panduan-repository.md`)
+- Tautan repository: https://github.com/MahendraSp56/buku-tamu
 - Tautan video (≤ 3 menit): ............ (naskah: `dokumentasi/naskah-video-demo.md`)
 
 ## Rujukan
