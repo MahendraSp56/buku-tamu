@@ -19,3 +19,12 @@ URL: http://localhost/buku-tamu/index.php
 | W9-03 | Klik label Nama/Email/Pesan memindahkan fokus ke kolom yang sesuai | L |
 | W9-04 | Tab: nama → email → pesan → Kirim, outline oranye 3px terlihat | L |
 | W9-05 | Lebar 360px: scrollWidth 360 = clientWidth 360, tanpa gulir horizontal | L |
+
+## Hasil uji minggu 10
+| ID | Hasil aktual | Status |
+|---|---|---|
+| W10-01 | jumlah 1, status aktif: "Jumlah pesan: 1" dan "Form siap." | L |
+| W10-02 | jumlah 3, status aktif: "Jumlah pesan: 3" dan "Form siap." | L |
+| W10-03 | jumlah 3, status tutup: "Jumlah pesan: 3" dan "Form ditutup." | L |
+| Form → proses.php | Kirim Rani: browser ke /proses.php (POST, 200), tampil "Halaman penerima sudah terbuka" | L |
+| mbstring | cek-lingkungan.php: "Versi PHP: 8.3.6, mbstring: tersedia" | L |
