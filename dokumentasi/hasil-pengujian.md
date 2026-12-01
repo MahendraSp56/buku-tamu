@@ -26,24 +26,24 @@ Data mentah setiap uji tersimpan dalam berkas JSON di folder `bukti/`, tangkapan
 | 9.1 | Buka `/index.php` versi cek lokasi | Tampil "Folder Buku Tamu sudah benar" | h1 = "Folder Buku Tamu sudah benar" (`bukti/m09-9.1-cek-lokasi.png`) | L | |
 | 9.2 | Buka kerangka | Judul, petunjuk, tombol tampil; belum ada kolom | action=proses.php, method=post, komentar penanda dan tombol berada di dalam form, 0 kolom | L | |
 | 9.3 | Periksa tiga pasangan for/id/name | Cocok semua | Nama: for=id=name=`nama`, maxlength 80; Email: `email`, type email, 120; Pesan: `pesan`, textarea rows 5, 500; ketiganya required | L | |
-| W9-01 | Nama kosong; email dan pesan valid; Kirim | Browser menahan, petunjuk nama | URL tetap `/index.php`, `nama.validity.valid=false`, pesan "Please fill out this field.", fokus pindah ke nama | L || belum diuji ulang di XAMPP |
-| W9-02 | Email `rani`; Kirim | Browser menahan karena format | URL tetap, `typeMismatch=true`, pesan "Please include an '@'..." | L || belum diuji ulang di XAMPP |
-| W9-03 | Klik label Nama, Email, Pesan | Fokus pindah ke kendali masing-masing | activeElement: nama, email, pesan | L || belum diuji ulang di XAMPP |
-| W9-04 | Tab sampai Kirim | Urutan wajar dan terlihat | nama → email → pesan → button, masing-masing outline solid 3px rgb(182,87,0) = #b65700 (`bukti/m09-9.5-W9-04-fokus-keyboard.png`) | L || belum diuji ulang di XAMPP |
-| W9-05 | Viewport 360px | Muat tanpa gulir horizontal | scrollWidth 360 = clientWidth 360, lebar main 336px, input 304px (`bukti/m09-9.5-W9-05-layar-360px.png`) | L || belum diuji ulang di XAMPP |
+| W9-01 | Nama kosong; email dan pesan valid; Kirim | Browser menahan, petunjuk nama | URL tetap `/index.php`, `nama.validity.valid=false`, pesan "Please fill out this field.", fokus pindah ke nama | L | belum diuji ulang di XAMPP |
+| W9-02 | Email `rani`; Kirim | Browser menahan karena format | URL tetap, `typeMismatch=true`, pesan "Please include an '@'..." | L | belum diuji ulang di XAMPP |
+| W9-03 | Klik label Nama, Email, Pesan | Fokus pindah ke kendali masing-masing | activeElement: nama, email, pesan | L | belum diuji ulang di XAMPP |
+| W9-04 | Tab sampai Kirim | Urutan wajar dan terlihat | nama → email → pesan → button, masing-masing outline solid 3px rgb(182,87,0) = #b65700 (`bukti/m09-9.5-W9-04-fokus-keyboard.png`) | L | belum diuji ulang di XAMPP |
+| W9-05 | Viewport 360px | Muat tanpa gulir horizontal | scrollWidth 360 = clientWidth 360, lebar main 336px, input 304px (`bukti/m09-9.5-W9-05-layar-360px.png`) | L | belum diuji ulang di XAMPP |
 | Catatan | Kirim data valid sebelum proses.php dibuat | Boleh 404 (bukan checkpoint) | `/proses.php` status 404 | — | |
 
 ## Minggu 10 — PHP lokal (MP hlm. 15–17)
 
 | ID uji | Input / tindakan | Harapan | Hasil aktual | Status | Hasil aktual XAMPP |
 |---|---|---|---|---|---|
-| W10-01 | jumlah 1, status aktif | Jumlah pesan: 1; Form siap | "Jumlah pesan: 1", "Form siap." | L || L — Jumlah pesan: 1, Form siap. |
-| W10-02 | jumlah 3, status aktif | Jumlah pesan: 3; Form siap | "Jumlah pesan: 3", "Form siap." | L || belum diuji ulang di XAMPP |
-| W10-03 | jumlah 3, status tutup | Jumlah pesan: 3; Form ditutup | "Jumlah pesan: 3", "Form ditutup." | L || belum diuji ulang di XAMPP |
+| W10-01 | jumlah 1, status aktif | Jumlah pesan: 1; Form siap | "Jumlah pesan: 1", "Form siap." | L | L — Jumlah pesan: 1, Form siap. |
+| W10-02 | jumlah 3, status aktif | Jumlah pesan: 3; Form siap | "Jumlah pesan: 3", "Form siap." | L | belum diuji ulang di XAMPP |
+| W10-03 | jumlah 3, status tutup | Jumlah pesan: 3; Form ditutup | "Jumlah pesan: 3", "Form ditutup." | L | belum diuji ulang di XAMPP |
 | Source | View source latihan.php | HTML tanpa kode PHP | Respons hanya berisi `<p>Jumlah pesan: 1</p>` dan `<p>Form siap.</p>`; tidak ada `<?php` atau `<?=` | L | |
 | Diagnosis | Hapus `;` pada `$jumlah = 1` | Muncul kegagalan | HTTP 500; pesan PHP: `Parse error: syntax error, unexpected variable "$status" ... on line 3`. Titik koma dipulihkan, `php -l` bersih | L | |
 | 10.3 | Kirim Rani ke proses.php sementara | Pindah ke proses.php, Rani belum tampil | URL `/proses.php`, metode POST, 200, h1 "Halaman penerima sudah terbuka", kata Rani tidak tampil; tautan kembali membuka form lagi | L | |
-| 10.4 | Buka cek-lingkungan.php | Versi PHP + mbstring tersedia | "Versi PHP: 8.3.6 / mbstring: tersedia", Content-Type text/plain | L || L — Versi PHP 8.3.37, mbstring tersedia |
+| 10.4 | Buka cek-lingkungan.php | Versi PHP + mbstring tersedia | "Versi PHP: 8.3.6 / mbstring: tersedia", Content-Type text/plain | L | L — Versi PHP 8.3.37, mbstring tersedia |
 
 ## Minggu 11 — POST dan output (MP hlm. 22, 25)
 
@@ -51,19 +51,19 @@ Versi belajar satu kolom:
 
 | ID uji | Input / tindakan | Harapan | Hasil aktual | Status | Hasil aktual XAMPP |
 |---|---|---|---|---|---|
-| W11-01 | Nama Rani, lainnya valid | Nama: Rani | Payload `nama=Rani&...`, layar "Nama: Rani" | L || belum diuji ulang di XAMPP |
-| W11-02 | Nama `" Rani "` | Spasi tepi hilang | Payload `nama=+Rani+`, sumber respons `<p>Nama: Rani</p>`; $nama setelah trim = "Rani" | L || belum diuji ulang di XAMPP |
-| W11-03 | Buka proses.php dari address bar | GET ditolak, 405 | Metode GET, status 405, "Gunakan form untuk mengirim data." | L || belum diuji ulang di XAMPP |
-| W11-04 | name `nama` → `nama_lengkap`, kirim | Nama kosong | Payload `nama_lengkap=Rani&...`, layar "Nama:" kosong. Setelah name dipulihkan: payload `nama=Rani`, "Nama: Rani" | L || belum diuji ulang di XAMPP |
+| W11-01 | Nama Rani, lainnya valid | Nama: Rani | Payload `nama=Rani&...`, layar "Nama: Rani" | L | belum diuji ulang di XAMPP |
+| W11-02 | Nama `" Rani "` | Spasi tepi hilang | Payload `nama=+Rani+`, sumber respons `<p>Nama: Rani</p>`; $nama setelah trim = "Rani" | L | belum diuji ulang di XAMPP |
+| W11-03 | Buka proses.php dari address bar | GET ditolak, 405 | Metode GET, status 405, "Gunakan form untuk mengirim data." | L | belum diuji ulang di XAMPP |
+| W11-04 | name `nama` → `nama_lengkap`, kirim | Nama kosong | Payload `nama_lengkap=Rani&...`, layar "Nama:" kosong. Setelah name dipulihkan: payload `nama=Rani`, "Nama: Rani" | L | belum diuji ulang di XAMPP |
 
 Versi tiga kolom:
 
 | ID uji | Input / tindakan | Harapan | Hasil aktual | Status | Hasil aktual XAMPP |
 |---|---|---|---|---|---|
-| W11-05 | Pesan Halo kampus | Tiga nilai tampil | "Data berhasil diterima", Nama: Rani, Email: rani@example.com, Pesan: Halo kampus (`bukti/m11-W11-05-tiga-nilai.png`) | L || L — kirim lewat form: Data berhasil diterima, tiga nilai tampil |
-| W11-06 | Pesan `<b>Halo</b>` | Tag literal, tidak tebal | Layar `<b>Halo</b>`, 0 elemen `<b>` terbentuk, sumber `&lt;b&gt;Halo&lt;/b&gt;` | L || L — `&lt;b&gt;Halo&lt;/b&gt;` di sumber (via W12-08) |
-| W11-07 | Pesan dua baris | Baris baru tetap terlihat | Teks "Halo kampus⏎Sampai jumpa", white-space pre-wrap, tinggi paragraf 51px (dua baris) | L || belum diuji ulang di XAMPP |
-| W11-08 | GET ulang proses.php | Tetap ditolak | 405, header `Allow: POST` | L || L — 405, Allow: POST |
+| W11-05 | Pesan Halo kampus | Tiga nilai tampil | "Data berhasil diterima", Nama: Rani, Email: rani@example.com, Pesan: Halo kampus (`bukti/m11-W11-05-tiga-nilai.png`) | L | L — kirim lewat form: Data berhasil diterima, tiga nilai tampil |
+| W11-06 | Pesan `<b>Halo</b>` | Tag literal, tidak tebal | Layar `<b>Halo</b>`, 0 elemen `<b>` terbentuk, sumber `&lt;b&gt;Halo&lt;/b&gt;` | L | L — `&lt;b&gt;Halo&lt;/b&gt;` di sumber (via W12-08) |
+| W11-07 | Pesan dua baris | Baris baru tetap terlihat | Teks "Halo kampus⏎Sampai jumpa", white-space pre-wrap, tinggi paragraf 51px (dua baris) | L | belum diuji ulang di XAMPP |
+| W11-08 | GET ulang proses.php | Tetap ditolak | 405, header `Allow: POST` | L | L — 405, Allow: POST |
 | Network | DevTools Network saat kirim | Metode POST, Form Data cocok dengan name | Request Method POST, Content-Type `application/x-www-form-urlencoded`, Form Data: nama=Rani, email=rani@example.com, pesan=Halo kampus | L | |
 
 ## Minggu 12 — Matriks uji normal, gagal, dan batas (MP hlm. 32)
@@ -72,19 +72,19 @@ Kondisi uji: `novalidate` ditambahkan sementara pada form; `maxlength` dilepas *
 
 | ID uji | Input / tindakan | Harapan server | Hasil aktual | Status | Hasil aktual XAMPP |
 |---|---|---|---|---|---|
-| W12-01 | Rani; rani@example.com; Halo kampus | Sukses, tiga nilai, 200 | 200, "Data berhasil diterima", nilai tampil (`bukti/m12-W12-01-sukses.png`) | L || L — 200, sukses |
-| W12-02 | Nama 3 spasi | Nama ditolak, 422 | 422, satu kesalahan "Nama wajib diisi, maksimal 80 karakter." | L || L — 422, 1 error |
-| W12-03 | Email `rani@` | Email ditolak, 422 | 422, "Email belum valid atau terlalu panjang." | L || L — 422, 1 error |
-| W12-04 | Pesan kosong | Pesan ditolak, 422 | 422, "Pesan wajib diisi, maksimal 500 karakter." | L || L — 422 |
-| W12-04 | Pesan 5 spasi | Pesan ditolak, 422 | 422, "Pesan wajib diisi, maksimal 500 karakter." | L || L — 422 |
-| W12-05 | Nama 80 huruf A | Lolos panjang | Terkirim 80 karakter, 200, sukses | L || L — 200 |
-| W12-05 | Nama 81 huruf A | Ditolak | Terkirim 81 karakter, 422, kesalahan nama | L || L — 422 |
-| W12-06 | Pesan 500 huruf A | Lolos panjang | Terkirim 500, 200, sukses | L || L — 200 |
-| W12-06 | Pesan 501 huruf A | Ditolak | Terkirim 501, 422, kesalahan pesan | L || L — 422 |
-| W12-07 | Email 120 karakter (60 a + @ + 55 b + .com) | Lolos panjang | Terkirim 120, 200, sukses | L || L — 200 |
-| W12-07 | Email 121 karakter (domain 56 b) | Ditolak | Terkirim 121, 422, kesalahan email | L || L — 422 |
-| W12-08 | Pesan `<b>Halo</b>` | Tag literal | 200, layar `<b>Halo</b>`, sumber `&lt;b&gt;Halo&lt;/b&gt;`, 0 elemen b | L || L — 200, ter-encode |
-| W12-09 | GET langsung ke proses.php | Metode ditolak, 405 | 405, `Allow: POST`, "Gunakan form untuk mengirim data." | L || L — 405, Allow: POST |
+| W12-01 | Rani; rani@example.com; Halo kampus | Sukses, tiga nilai, 200 | 200, "Data berhasil diterima", nilai tampil (`bukti/m12-W12-01-sukses.png`) | L | L — 200, sukses |
+| W12-02 | Nama 3 spasi | Nama ditolak, 422 | 422, satu kesalahan "Nama wajib diisi, maksimal 80 karakter." | L | L — 422, 1 error |
+| W12-03 | Email `rani@` | Email ditolak, 422 | 422, "Email belum valid atau terlalu panjang." | L | L — 422, 1 error |
+| W12-04 | Pesan kosong | Pesan ditolak, 422 | 422, "Pesan wajib diisi, maksimal 500 karakter." | L | L — 422 |
+| W12-04 | Pesan 5 spasi | Pesan ditolak, 422 | 422, "Pesan wajib diisi, maksimal 500 karakter." | L | L — 422 |
+| W12-05 | Nama 80 huruf A | Lolos panjang | Terkirim 80 karakter, 200, sukses | L | L — 200 |
+| W12-05 | Nama 81 huruf A | Ditolak | Terkirim 81 karakter, 422, kesalahan nama | L | L — 422 |
+| W12-06 | Pesan 500 huruf A | Lolos panjang | Terkirim 500, 200, sukses | L | L — 200 |
+| W12-06 | Pesan 501 huruf A | Ditolak | Terkirim 501, 422, kesalahan pesan | L | L — 422 |
+| W12-07 | Email 120 karakter (60 a + @ + 55 b + .com) | Lolos panjang | Terkirim 120, 200, sukses | L | L — 200 |
+| W12-07 | Email 121 karakter (domain 56 b) | Ditolak | Terkirim 121, 422, kesalahan email | L | L — 422 |
+| W12-08 | Pesan `<b>Halo</b>` | Tag literal | 200, layar `<b>Halo</b>`, sumber `&lt;b&gt;Halo&lt;/b&gt;`, 0 elemen b | L | L — 200, ter-encode |
+| W12-09 | GET langsung ke proses.php | Metode ditolak, 405 | 405, `Allow: POST`, "Gunakan form untuk mengirim data." | L | L — 405, Allow: POST |
 
 ### Uji tambahan langkah 12.6 dan Modul Belajar 12.6
 
