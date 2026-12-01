@@ -1,0 +1,46 @@
+{
+  "W11-05": {
+    "status": 200,
+    "layar": [
+      "Data berhasil diterima",
+      "Nama: Rani",
+      "Email: rani@example.com",
+      "Pesan",
+      "Halo kampus",
+      "Data hanya ditampilkan, tidak disimpan permanen.",
+      "Kembali ke form"
+    ]
+  },
+  "Network_DevTools": {
+    "Request URL": "http://localhost:8000/proses.php (server uji php -S; di XAMPP: http://localhost/buku-tamu/proses.php)",
+    "Request Method": "POST",
+    "Status Code": 200,
+    "Content-Type permintaan": "application/x-www-form-urlencoded",
+    "Form Data (payload mentah)": "nama=Rani&email=rani%40example.com&pesan=Halo+kampus",
+    "Form Data (terurai)": {
+      "nama": "Rani",
+      "email": "rani@example.com",
+      "pesan": "Halo kampus"
+    }
+  },
+  "W11-06": {
+    "status": 200,
+    "teks_layar_pesan": "<b>Halo</b>",
+    "elemen_b_terbentuk": 0,
+    "source_respons": [
+      "<p class=\"pesan\">&lt;b&gt;Halo&lt;/b&gt;</p>"
+    ]
+  },
+  "W11-07": {
+    "status": 200,
+    "teks_layar_pesan": "Halo kampus\nSampai jumpa",
+    "tinggi_paragraf_px": 51.1875,
+    "white_space": "pre-wrap"
+  },
+  "W11-08": {
+    "metode": "GET",
+    "status": 405,
+    "header_Allow": "POST",
+    "layar": "Gunakan form untuk mengirim data."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "action": "proses.php",
+  "method": "post",
+  "komentarDalamForm": true,
+  "tombolDalamForm": true,
+  "jumlahKolom": 0
+}

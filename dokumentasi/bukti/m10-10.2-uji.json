@@ -1,0 +1,40 @@
+{
+  "W10-01": {
+    "jumlah": 1,
+    "status": "aktif",
+    "http": 200,
+    "teks_layar": [
+      "Latihan PHP",
+      "Jumlah pesan: 1",
+      "Form siap."
+    ]
+  },
+  "W10-02": {
+    "jumlah": 3,
+    "status": "aktif",
+    "http": 200,
+    "teks_layar": [
+      "Latihan PHP",
+      "Jumlah pesan: 3",
+      "Form siap."
+    ]
+  },
+  "W10-03": {
+    "jumlah": 3,
+    "status": "tutup",
+    "http": 200,
+    "teks_layar": [
+      "Latihan PHP",
+      "Jumlah pesan: 3",
+      "Form ditutup."
+    ]
+  },
+  "view_source_respons": "<!doctype html>\n<html lang=\"id\">\n<head><meta charset=\"UTF-8\"><title>Latihan PHP</title></head>\n<body>\n  <h1>Latihan PHP</h1>\n  <p>Jumlah pesan: 1</p>\n      <p>Form siap.</p>\n  </body>\n</html>\n",
+  "kode_php_ikut_terkirim": false,
+  "diagnosis_tanpa_titik_koma": {
+    "http": 500,
+    "respons_badan": "(kosong, browser menampilkan halaman error HTTP 500)",
+    "php_l": "Errors parsing /home/claude/buku-tamu/latihan.php"
+  },
+  "setelah_dipulihkan_php_l": "No syntax errors detected in /home/claude/buku-tamu/latihan.php"
+}

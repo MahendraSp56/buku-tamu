@@ -1,0 +1,42 @@
+{
+  "W9-01": {
+    "url_setelah_kirim": "/index.php",
+    "nama_valid": false,
+    "pesan_browser": "Please fill out this field.",
+    "fokus": "nama"
+  },
+  "W9-02": {
+    "url_setelah_kirim": "/index.php",
+    "email_typeMismatch": true,
+    "pesan_browser": "Please include an '@' in the email address. 'rani' is missing an '@'."
+  },
+  "W9-03": {
+    "Nama": "nama",
+    "Email": "email",
+    "Pesan maksimal 500 karakter": "pesan"
+  },
+  "W9-04": [
+    "nama | outline solid 3px rgb(182, 87, 0)",
+    "email | outline solid 3px rgb(182, 87, 0)",
+    "pesan | outline solid 3px rgb(182, 87, 0)",
+    "button | outline solid 3px rgb(182, 87, 0)"
+  ],
+  "catatan_kirim_valid_minggu9": {
+    "saat_minggu_9_proses_php_belum_ada": {
+      "url": "/proses.php",
+      "status": 404
+    },
+    "uji_ulang_setelah_proses_php_ada": {
+      "url": "/proses.php",
+      "status": 200
+    }
+  },
+  "W9-05": {
+    "viewport": 360,
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "gulirHorizontal": false,
+    "lebarMain": 336,
+    "lebarInput": 304
+  }
+}

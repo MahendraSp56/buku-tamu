@@ -1,0 +1,31 @@
+{
+  "W11-01": {
+    "metode": "POST",
+    "post": "nama=Rani&email=rani%40example.com&pesan=Halo+kampus",
+    "status": 200,
+    "layar": "Nama: Rani"
+  },
+  "W11-02": {
+    "post": "nama=+Rani+&email=rani%40example.com&pesan=Halo+kampus",
+    "status": 200,
+    "layar": "Nama: Rani",
+    "source_paragraf": [
+      "<p>Nama: Rani</p>"
+    ]
+  },
+  "W11-03": {
+    "metode": "GET",
+    "status": 405,
+    "layar": "Gunakan form untuk mengirim data."
+  },
+  "W11-04": {
+    "post": "nama_lengkap=Rani&email=rani%40example.com&pesan=Halo+kampus",
+    "status": 200,
+    "layar": "Nama:"
+  },
+  "W11-04_setelah_pulih": {
+    "post": "nama=Rani&email=rani%40example.com&pesan=Halo+kampus",
+    "layar": "Nama: Rani"
+  },
+  "index_php_kembali_seperti_commit": true
+}

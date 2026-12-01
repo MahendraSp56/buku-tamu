@@ -107,6 +107,8 @@ Lingkungan uji: PHP 8.3.6 built-in server + Google Chrome headless (Linux), 1 De
 | 12.6 | Nama spasi + rani@ + Halo | Dua kesalahan | 422, dua butir | L |
 | 12.6 opsional | `name="nama[]"` | 400 | 400 "Semua isian harus berupa teks." | L |
 
+Ringkasan visual setiap tahap: `dokumentasi/bukti/ringkasan-visual-per-tahap.png`.
+
 Uji server (W12) memakai `novalidate` dan pelepasan `maxlength` sementara; keduanya sudah dipulihkan (git diff index.php bersih, nama kosong kembali ditahan browser).
 
 ## Perbaikan

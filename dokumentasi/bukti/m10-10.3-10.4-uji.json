@@ -1,0 +1,18 @@
+{
+  "kirim_form": {
+    "url": "/proses.php",
+    "metode": "POST",
+    "status": 200,
+    "h1": "Halaman penerima sudah terbuka",
+    "nama_rani_tampil": false
+  },
+  "tautan_kembali": {
+    "url": "/index.php",
+    "form_ada": true
+  },
+  "cek_lingkungan": {
+    "status": 200,
+    "content_type": "text/plain; charset=UTF-8",
+    "isi": "Versi PHP: 8.3.6\nmbstring: tersedia"
+  }
+}

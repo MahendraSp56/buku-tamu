@@ -1,0 +1,32 @@
+{
+  "Nama": {
+    "for": "nama",
+    "tag": "input",
+    "id": "nama",
+    "name": "nama",
+    "type": "text",
+    "required": true,
+    "maxlength": 80,
+    "rows": null
+  },
+  "Email": {
+    "for": "email",
+    "tag": "input",
+    "id": "email",
+    "name": "email",
+    "type": "email",
+    "required": true,
+    "maxlength": 120,
+    "rows": null
+  },
+  "Pesan maksimal 500 karakter": {
+    "for": "pesan",
+    "tag": "textarea",
+    "id": "pesan",
+    "name": "pesan",
+    "type": "textarea",
+    "required": true,
+    "maxlength": 500,
+    "rows": 5
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "pra_uji": {
+    "ketik_81_A_dengan_maxlength": 80,
+    "nama_spasi_email_rani@_tanpa_novalidate": {
+      "url": "/index.php",
+      "nama_lolos_required_browser": true,
+      "email_valid_browser": false,
+      "pesan_browser": "Please enter a part following '@'. 'rani@' is incomplete."
+    }
+  },
+  "kasus": {
+    "W12-01": {
+      "status": 200,
+      "panjang_terkirim": {
+        "nama": 4,
+        "email": 16,
+        "pesan": 11
+      },
+      "judul": "Data berhasil diterima",
+      "daftar_kesalahan": [],
+      "tampil": [
+        "Nama: Rani"
+      ]
+    },
+    "W12-02": {
+      "status": 422,
+      "panjang_terkirim": {
+        "nama": 3,
+        "email": 16,
+        "pesan": 11
+      },
+      "judul": "Periksa kembali isian",
+      "daftar_kesalahan": [
+        "Nama wajib diisi, maksimal 80 karakter."
+      ]
+    },
+    "W12-03": {
+      "status": 422,
+      "panjang_terkirim": {
+        "nama": 4,
+        "email": 5,
+        "pesan": 11
+      },
+      "judul": "Periksa kembali isian",
+      "daftar_kesalahan": [
+        "Email belum valid atau terlalu panjang."
+      ]
+    },
+    "W12-04a (pesan kosong)": {
+      "status": 422,
+      "panjang_terkirim": {
+        "nama": 4,
+        "email": 16,
+        "pesan": 0
+      },
+      "judul": "Periksa kembali isian",
+      "daftar_kesalahan": [
+        "Pesan wajib diisi, maksimal 500 karakter."
+      ]
+    },
+    "W12-04b (pesan spasi)": {
+      "status": 422,
+      "panjang_terkirim": {
+        "nama": 4,
+        "email": 16,
+        "pesan": 5
+      },
+      "judul": "Periksa kembali isian",
+      "daftar_kesalahan": [
+        "Pesan wajib diisi, maksimal 500 karakter."
+      ]
+    },
+    "W12-05a (nama 80)": {
+      "status": 200,
+      "panjang_terkirim": {
+        "nama": 80,
+        "email": 16,
+        "pesan": 11
+      },
+      "judul": "Data berhasil diterima",
+      "daftar_kesalahan": [],
+      "tampil": [
+        "Nama: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      ]
+    },
+    "W12-05b (nama 81)": {
+      "status": 422,
+      "panjang_terkirim": {
+        "nama": 81,
+        "email": 16,
+        "pesan": 11
+      },
+      "judul": "Periksa kembali isian",
+      "daftar_kesalahan": [
+        "Nama wajib diisi, maksimal 80 karakter."
+      ]
+    },
+    "W12-06a (pesan 500)": {
+      "status": 200,
+      "panjang_terkirim": {
+        "nama": 4,
+        "email": 16,
+        "pesan": 500
+      },
+      "judul": "Data berhasil diterima",
+      "daftar_kesalahan": [],
+      "tampil": [
+        "Nama: Rani"
+      ]
+    },
+    "W12-06b (pesan 501)": {
+      "status": 422,
+      "panjang_terkirim": {
+        "nama": 4,
+        "email": 16,
+        "pesan": 501
+      },
+      "judul": "Periksa kembali isian",
+      "daftar_kesalahan": [
+        "Pesan wajib diisi, maksimal 500 karakter."
+      ]
+    },
+    "W12-07a (email 120)": {
+      "status": 200,
+      "panjang_terkirim": {
+        "nama": 4,
+        "email": 120,
+        "pesan": 11
+      },
+      "judul": "Data berhasil diterima",
+      "daftar_kesalahan": [],
+      "tampil": [
+        "Nama: Rani"
+      ]
+    },
+    "W12-07b (email 121)": {
+      "status": 422,
+      "panjang_terkirim": {
+        "nama": 4,
+        "email": 121,
+        "pesan": 11
+      },
+      "judul": "Periksa kembali isian",
+      "daftar_kesalahan": [
+        "Email belum valid atau terlalu panjang."
+      ]
+    },
+    "W12-08": {
+      "status": 200,
+      "panjang_terkirim": {
+        "nama": 4,
+        "email": 16,
+        "pesan": 11
+      },
+      "judul": "Data berhasil diterima",
+      "daftar_kesalahan": [],
+      "tampil": [
+        "Nama: Rani"
+      ],
+      "elemen_b_terbentuk": 0,
+      "source": [
+        "<p class=\"pesan\">&lt;b&gt;Halo&lt;/b&gt;</p>"
+      ]
+    },
+    "W12-09": {
+      "metode": "GET",
+      "status": 405,
+      "Allow": "POST",
+      "layar": "Gunakan form untuk mengirim data."
+    },
+    "12.6 gabungan (nama 3 spasi, rani@, Halo)": {
+      "status": 422,
+      "panjang_terkirim": {
+        "nama": 3,
+        "email": 5,
+        "pesan": 4
+      },
+      "judul": "Periksa kembali isian",
+      "daftar_kesalahan": [
+        "Nama wajib diisi, maksimal 80 karakter.",
+        "Email belum valid atau terlalu panjang."
+      ]
+    },
+    "MB 12.6 Kasus A (' Rani ')": {
+      "status": 200,
+      "panjang_terkirim": {
+        "nama": 6,
+        "email": 16,
+        "pesan": 11
+      },
+      "judul": "Data berhasil diterima",
+      "daftar_kesalahan": [],
+      "tampil": [
+        "Nama: Rani"
+      ]
+    },
+    "MB 12.6 Kasus C (pesan 501 A)": {
+      "status": 422,
+      "panjang_terkirim": {
+        "nama": 4,
+        "email": 16,
+        "pesan": 501
+      },
+      "judul": "Periksa kembali isian",
+      "daftar_kesalahan": [
+        "Pesan wajib diisi, maksimal 500 karakter."
+      ]
+    },
+    "12.6 opsional name=nama[]": {
+      "payload": "nama%5B%5D=Rani&email=rani%40example.com&pesan=Halo+kampus",
+      "status": 400,
+      "layar": "Semua isian harus berupa teks."
+    }
+  },
+  "pasca_uji": {
+    "git_diff_index_php_bersih": true,
+    "atribut": {
+      "novalidate": false,
+      "nama": [
+        true,
+        80
+      ],
+      "email": [
+        true,
+        120
+      ],
+      "pesan": [
+        true,
+        500
+      ]
+    },
+    "penolakan_browser_kembali (nama kosong)": {
+      "url": "/index.php",
+      "pesan": "Please fill out this field."
+    },
+    "kiriman_normal_ulang": {
+      "status": 200,
+      "panjang_terkirim": {
+        "nama": 4,
+        "email": 16,
+        "pesan": 11
+      },
+      "judul": "Data berhasil diterima",
+      "daftar_kesalahan": [],
+      "tampil": [
+        "Nama: Rani"
+      ]
+    }
+  },
+  "data_uji_php": {
+    "Nama 80": 80,
+    "Nama 81": 81,
+    "Pesan 500": 500,
+    "Pesan 501": 501,
+    "Email 120": 120,
+    "Email 121": 121
+  }
+}
