@@ -83,7 +83,7 @@ Panjang dihitung `mb_strlen(..., "UTF-8")`. Status respons: 200 sukses, 422 gaga
 
 ## Hasil uji aktual
 
-Lingkungan uji: PHP 8.3.6 built-in server + Google Chrome headless (Linux), 1 Desember 2026. **Wajib diulang di XAMPP lab** sebelum pengumpulan. Rincian lengkap: `dokumentasi/hasil-pengujian.md`.
+Lingkungan uji: PHP 8.3.6 built-in server + Google Chrome headless (Linux), 1 Desember 2026. Uji ulang di XAMPP 8.3.37 (laptop sendiri, 1 Desember 2026): semua kasus W12-01..09, uji gabungan, dan uji `nama[]` lolos; kolom XAMPP terisi di hasil-pengujian.md. Rincian lengkap: `dokumentasi/hasil-pengujian.md`.
 
 | ID | Masukan / tindakan | Harapan | Hasil aktual | Status |
 |---|---|---|---|---|
