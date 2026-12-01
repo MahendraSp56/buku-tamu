@@ -7,7 +7,7 @@ Proyek PjBL 1 Pemrograman Web Dasar (A12.76305), minggu 9–12. Form tiga kolom 
 | | |
 |---|---|
 | Nama dan NIM | Mahendra Saputra — A12.2025.07417 |
-| Kelas | ............ |
+| Kelas | A12.6302 |
 | Program studi | S1 Sistem Informasi, Universitas Dian Nuswantoro |
 | Pengampu | Lalang Erawan |
 | Tema | Buku Tamu (kasus Buku Tamu Rani) |
@@ -130,12 +130,13 @@ docs: lembar kerja, hasil uji, dan audit
 docs: catat hasil uji ulang di XAMPP 8.3.37
 docs: rapikan tabel hasil uji XAMPP
 docs: isi tautan repository
+docs: isi kelas dan status video
 ```
 
 ## Luaran akhir
 
 - Tautan repository: https://github.com/MahendraSp56/buku-tamu
-- Tautan video (≤ 3 menit): ............ (naskah: `dokumentasi/naskah-video-demo.md`)
+- Tautan video (≤ 3 menit): menyusul bila diminta dosen (naskah sudah disiapkan: `dokumentasi/naskah-video-demo.md`)
 
 ## Rujukan
 
