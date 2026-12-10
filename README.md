@@ -132,12 +132,3 @@ docs: rapikan tabel hasil uji XAMPP
 docs: isi tautan repository
 docs: isi kelas dan status video
 ```
-
-## Luaran akhir
-
-- Tautan repository: https://github.com/MahendraSp56/buku-tamu
-- Tautan video (≤ 3 menit): menyusul bila diminta dosen (naskah sudah disiapkan: `dokumentasi/naskah-video-demo.md`)
-
-## Rujukan
-
-Modul Praktikum, Modul Belajar, dan Slide Teori PWD Minggu 9–12 (Lalang Erawan, Edisi revisi kontekstual November 2026); PHP Manual ($_POST, htmlspecialchars, filter_var, mb_strlen); MDN Web Docs — Sending form data.
