@@ -132,3 +132,13 @@ docs: rapikan tabel hasil uji XAMPP
 docs: isi tautan repository
 docs: isi kelas dan status video
 ```
+
+## Luaran akhir
+
+- Tautan repository: https://github.com/MahendraSp56/buku-tamu
+- Tautan video demonstrasi (2 menit 21 detik): https://drive.google.com/drive/folders/15PxjSZMwnOjMut2CsklUkZSfzN57nVOY?usp=sharing
+- Isi video: proses pengisian form, respons sukses (status 200), output ter-encode, validasi browser, validasi server (status 422), dan penolakan akses GET (status 405). Naskah: `dokumentasi/naskah-video-demo.md`
+
+## Rujukan
+
+Modul Praktikum, Modul Belajar, dan Slide Teori PWD Minggu 9–12 (Lalang Erawan, Edisi revisi kontekstual November 2026); PHP Manual ($_POST, htmlspecialchars, filter_var, mb_strlen); MDN Web Docs — Sending form data.
